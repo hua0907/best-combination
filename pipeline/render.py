@@ -202,6 +202,9 @@ def section_after(rec, rv, t):
             f'{case_heads()}<th>结果（按平均）</th></tr>{rows}</table>')
 
 
+CN = '零一两三四五六七八九十'      # a count of debaters in words, for the page
+
+
 def section_votes(rv):
     hits = {x['code'] for x in rv['t1']}
     rows, others = '', ''
@@ -222,8 +225,9 @@ def section_votes(rv):
         else:
             picks = '；'.join(f'{"①②"[i]} {esc(p["label"])}' for i, p in enumerate(m['picks']))
             others += f'<tr><td>{esc(m["name"])}</td><td>{picks or "不选（" + esc(m["abstain"]) + "）"}</td></tr>'
+    n_others = sum(1 for m in rv['members'] if not m['member'])
     return (f'<table><tr><th>成员</th><th>判断</th><th>① 第一选择（算）</th><th>② 第二选择（不算）</th></tr>{rows}</table>'
-            '<details><summary>另外四位辩手的选票（不参与最优组合）</summary><table><tr><th>辩手</th><th>选票</th></tr>'
+            f'<details><summary>另外{CN[n_others]}位辩手的选票（不参与最优组合）</summary><table><tr><th>辩手</th><th>选票</th></tr>'
             f'{others}</table></details>')
 
 
@@ -322,7 +326,7 @@ def page(rec, t, votes):
             rt = f'<p>{esc(rv["roundtable_note"])}</p>'
         body += ['<h2>五位成员的选票</h2>', section_votes(rv), '<h2>持仓与卖出提醒</h2>', section_positions(rec, t),
                  '<h2>盘面简报</h2><ul>' + ''.join(f'<li>{md(x)}</li>' for x in rv['briefing']) + '</ul>',
-                 '<h2>圆桌九位的共识票（只作参考，不是买入信号）</h2>', rt, section_check(rec)]
+                 f'<h2>圆桌{CN[len(rv["members"])]}位的共识票（只作参考，不是买入信号）</h2>', rt, section_check(rec)]
     body += ['<h2>战绩</h2>', section_record(t, votes, rule), section_after(rec, rv, t),
              '<h2>规则与风险</h2><ul>'
              '<li>只用收盘后 15:10 复盘；买入：下一个交易日开盘集合竞价，开盘一字涨停的挂涨停价排队，全天不开板就买不到；'

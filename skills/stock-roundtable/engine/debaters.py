@@ -616,5 +616,6 @@ class Ruihexian(Debater):
 
 
 def all_debaters():
-    return [ChaoguYangjia(), Kobe92(), ChenXiaoqun(), ZhaoLaoge(), ZhangMengzhu(), FangXinxia(), ZuoshouXinyi(),
-            QiaoBangzhu(), Ruihexian()]
+    # Retired 2026-11-15 (skills_retired/README.md): 章盟主 and 方新侠 never published a method of their own; 瑞鹤仙
+    # trades on earnings and announcements the backtest cannot see. The classes stay, unused.
+    return [ChaoguYangjia(), Kobe92(), ChenXiaoqun(), ZhaoLaoge(), ZuoshouXinyi(), QiaoBangzhu()]

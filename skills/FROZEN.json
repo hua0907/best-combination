@@ -10,7 +10,7 @@
   "stock-roundtable/engine/chat.py": "c7951c6019b4ec01e9cdebf1504ff56bfc13e27b2ccbf310d9a9d3bbaa3e7185",
   "stock-roundtable/engine/config.py": "468ac9edf769a499888923439a0a259bfb014710860d379121ba9679445d44ae",
   "stock-roundtable/engine/context.py": "deeb0c3463f6b1081c297325c6d9204ceb79afc04a5d5c32b5e2d069f146d225",
-  "stock-roundtable/engine/debaters.py": "daa854a97c8c385a8a4a5663e6db77fa9262dd59828c01e23a643f71a3c773ad",
+  "stock-roundtable/engine/debaters.py": "3d1637343abcdacd964710f59127440a128ba82d8f092f4e6b87577d31e8dace",
   "stock-roundtable/engine/evaluate.py": "889c83942683956ce43d53e28a51b7bc0f075f147607e7f5a37942df83744a0d",
   "stock-roundtable/engine/market_cache.py": "53bfeadca4dd9c09eae0519edb9b9b509f420b39d9328ccabafb39219358baa7",
   "stock-roundtable/engine/meeting.py": "01fa275a307e53f29e1b88c8361d89031ad7f030bf1c8f1ac5d1b8bd49628b3f",
@@ -24,17 +24,28 @@
   "stock-roundtable/fetch_xdxr.py": "c6ede15ec839984432abbe4cd8af2c41bff409f41941e7390ff9f4cd139ce8bc",
   "stock-roundtable/run_day.py": "dd1863af22b23373b3e1a2e13134b348cbf546e58d0ccdaac327a4db5d2b86fa",
   "stock-roundtable/optimal_combo.py": "0ef3fdfbd0f9209ae6553c684c90d0a7eb3a7f7377e433075374a01b21300c78",
-  "stock-roundtable/SKILL.md": "4411178d65a0d18c2543d1abe40391c187d99ef15c6310ad689784c6c3b819d4",
-  "stock-roundtable/README.md": "9038c83a21d9ae811090f5085c6cf8a36802da28adfbbeadf307ac495bbedde5",
-  "stock-roundtable/最优组合策略.md": "93c88c5167f01ac8b225664760dd270b26bb4aa2f8818dc4c601cadabb0448ce",
+  "stock-roundtable/SKILL.md": "28974e36bc9dea30075fa20ac7c97c17af6d6ebbec9570c060d68416788a9554",
+  "stock-roundtable/README.md": "5ae3157842de326ee19689207d806a114b3145468977b93d786c8fd1b3b5dad8",
+  "stock-roundtable/最优组合策略.md": "446eba0d783b1a2a9f30ce37262a743d6fcfba3e304d9a96112e02b944979611",
   "chaogu-yangjia/SKILL.md": "533645efe87929cc2d5d982fdd5d9b3c452d92afb869ea76fd2252c385fc4c1a",
   "92-kobe-a-share/SKILL.md": "effaaed8ea1cad9ca9014267a089d313cd3674a57969a06d1c210e9b939b6e6d",
   "chen-xiaoqun-a-share/SKILL.md": "1b18ec5943f2d355c1278fc3e52987dbaeb70a48e289f35944425a25e6e369ed",
   "zhao-laoge/SKILL.md": "00207ec2e6e98a8cd6973023bf80c1156c9ac64a33b6199a388134ccd664ea22",
-  "zhang-mengzhu/SKILL.md": "8396bcea0631e3d660e06a1837a81c19a032248929dc45081e8495e86db4d0e7",
-  "fang-xinxia/SKILL.md": "10f3f6aead65f22df2d4aa3bffe42e2113302d8c339a018a81595e35a373b7b9",
-  "zuoshou-xinyi/SKILL.md": "58e3de1d20ada63dba42cfa32e9e55e7d9e966b215d699d97b9338ffde2a2c56",
-  "qiao-bangzhu/SKILL.md": "30b2d22afa3e8cf34994a262eb461eb6168d26be3cc7683fd75ebffcf332ce64",
-  "ruihexian/SKILL.md": "4c9b8b28a205004441f7230fca854155a7b17c6a7fb4afa406226e4d73bef588"
- }
+  "zuoshou-xinyi/SKILL.md": "0aeaacbde6f94f6d7c8058b65345a11a6bcc6fd9ad13fed2950df80f6e85881d",
+  "qiao-bangzhu/SKILL.md": "30b2d22afa3e8cf34994a262eb461eb6168d26be3cc7683fd75ebffcf332ce64"
+ },
+ "refrozen_at": "2026-11-15T08:20:08+08:00",
+ "revision": "2026-11-15：章盟主、方新侠淘汰（本人没有公开讲过自己的方法），瑞鹤仙淘汰（回测看不到他依据的业绩和公告）；作手新一的 SKILL.md 按原帖更正；圆桌的三份说明改成六位；D:\\skills\\stock 同步。最优组合五位成员不变。",
+ "revision_changed": [
+  "stock-roundtable/README.md",
+  "stock-roundtable/SKILL.md",
+  "stock-roundtable/engine/debaters.py",
+  "stock-roundtable/最优组合策略.md",
+  "zuoshou-xinyi/SKILL.md"
+ ],
+ "revision_removed": [
+  "zhang-mengzhu/SKILL.md",
+  "fang-xinxia/SKILL.md",
+  "ruihexian/SKILL.md"
+ ]
 }

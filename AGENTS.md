@@ -29,7 +29,7 @@
 
 ## 不要做的事
 
-- 不要自己选股或“分析出”买入建议；不要把 `review.roundtable`（圆桌九位的共识票）当成买入信号，只有 `review.t1` 是。
+- 不要自己选股或“分析出”买入建议；不要把 `review.roundtable`（圆桌六位的共识票）当成买入信号，只有 `review.t1` 是。
 - 不要改 `skills\` 里冻结的引擎和规则（指纹记在 `skills\FROZEN.json`，改了页面会警告，策略要重新验证）。
 - 不要删除或覆盖 `D:\data` 里的文件；当天数据只由 `pipeline\pull_today.py` 调用共用下载器写入。
 
