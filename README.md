@@ -102,6 +102,21 @@ python -X utf8 D:\review\timing\timing_study.py    # 重新验证（有缓存约
 - D:\youlong\.catdesk-output 下的日线和名称快照（引擎只读）。
 - 网络：TDX 行情服务器（分钟线、交易日历、除权除息；timing\watch.py 的盘中行情）。
 
+## Windows 换机恢复
+
+先把 [restore_review.ps1](restore_review.ps1) 复制到新电脑的桌面或下载目录。新电脑需要 D: 盘、Git for Windows，以及能读取数据私有仓库的 GitHub 账号。Git Credential Manager 可能在首次运行时打开登录页。首次完整恢复建议预留 **16 GiB** 可用空间。
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\restore_review.ps1
+powershell -NoProfile -ExecutionPolicy Bypass -File .\restore_review.ps1 -CheckOnly
+```
+
+脚本把代码检出到 `D:\review`，从数据仓库的 `data-2026-11-27-r1` Release 恢复分钟行情到 `D:\data`。`-Snapshot` 可指定使用同一清单格式的完整快照标签。下载的月份包及解压后的每份 CSV 都会核对大小和 SHA-256。重复运行时会跳过内容相同的 CSV。同名文件内容不同时，保留原文件并报告。首次解压可使用已安装的 7-Zip，或下载并校验官方便携版。现有检出仅在干净的 `main` 可快进时更新。
+
+`-CheckOnly` 只检查本地，不联网。恢复或检查结束时会列出仍缺的项目。行情下载器 `D:\youlong\scripts\tdx-daily-download.py`、股票池 `D:\youlong\.catdesk-output\pit-cache-data20\universe.json`、历史日线目录 `D:\youlong\.catdesk-output\pit-cache-data24-t0ev035\_daily-raw\` 需要从旧机补齐。历史日线也可用旧机的 `D:\review\skills\stock-roundtable\cache\daily_raw.parquet`。安装 Python 和所需模块后，运行 `-CheckOnly` 可以确认文件和 Python 导入情况。完整复盘还需要通达信行情网络及快照之后的完整交易日数据。
+
+检查通过后，双击 `D:\review\立即复盘.cmd`。需要桌面快捷方式和定时运行时，再执行 `D:\review\install_task.ps1`。脚本退出码为 `0` 表示检查通过，`1` 表示恢复或检查过程失败，`2` 表示仍存在缺项。
+
 ## 出问题时
 
 - 看 `logs\<日期>.log` 和 `reports\<日期>.json` 的 steps；各步骤的完整输出在 `logs\<日期>-*.out`。
